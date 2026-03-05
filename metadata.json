@@ -1,0 +1,5 @@
+{
+  "name": "GOALS GYM - Best Fitness Center in Kollam",
+  "description": "Premium unisex gym in Elampalloor, Kollam. State-of-the-art equipment, expert trainers, and motivating atmosphere.",
+  "requestFramePermissions": ["geolocation"]
+}
